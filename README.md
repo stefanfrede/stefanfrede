@@ -30,11 +30,6 @@ I have been working in the industry since 2003, primarily as a freelancer and mo
 - Testing with Mocha & Chai
 
 ### How to reach me
-
-Ehrenbergstraße 16a  
-Scanbox #03611  
-10245 Berlin  
-Germany
  
 💻: <a href="https://www.frede.dev/">Website</a>  
 💽: <a href="https://git.frede.dev/stefanfrede">Forgejo</a>  
